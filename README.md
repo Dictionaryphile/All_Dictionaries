@@ -290,6 +290,7 @@
 - [inogolo:Pronunciation Guide to the Names of People, Places, and Stuff](https://inogolo.com/)
 - [VOA Pronunciation Guide](http://pronounce.voanews.com/browse-all.php)
 - [PlayPhrase.me](https://www.playphrase.me/)
+- [XO English::494万句美剧/电影/TED/原著免费无限制台词视频检索与多语域语料库](https://www.xoenglish.com/tools/movie-quote-finder/)
 - [Visual Dictionary](http://www.ikonet.com/en/visualdictionary/)
 - [Visual Dictionary](https://infovisual.info/en)
 - [Visual Genome](https://visualgenome.org/)
